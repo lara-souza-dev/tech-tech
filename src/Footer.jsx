@@ -1,6 +1,22 @@
 import style from './Footer.module.css'
+import { useState } from 'react';
+import { FaInstagram } from "react-icons/fa";
+import { BsFillTelephoneFill } from "react-icons/bs";
+import { SiGmail } from "react-icons/si";
+import { FaWhatsapp } from "react-icons/fa";
 
 function Footer () {
+    const [mensagem, setMensagem] = useState("")
+
+    function enviarEmail() {
+        const input = document.getElementById("email")
+        const email = input.value
+
+        console.log(email)
+        input.value = ""
+        setMensagem("E-mail enviado com sucesso :)")
+    }
+
     return(
         <footer className={style.footer}>
             <div className={style.icons}>
@@ -19,18 +35,19 @@ function Footer () {
                 <div className={style.contact}>
                     <h1>CONTATO</h1>
                     <ul>
-                        <li>SAC 0800 042 434</li>
-                        <li>(48) 8408-4894</li>
-                        <li>tech.ajuda@gmail.com</li>
-                        <li>@tech.tech</li>
+                        <li> <BsFillTelephoneFill/> SAC 0800 042 434</li>
+                        <li> <FaWhatsapp/> (48) 8408-4894</li>
+                        <li> <SiGmail/> tech.ajuda@gmail.com</li>
+                        <li> <FaInstagram/> @tech.tech</li>
                     </ul>
                 </div>
                 <div className={style.update}>
-                    <h1 style={{textAlign: 'center', marginTop:'40px'}}>FIQUE POR DENTRO DAS NOVIDADES</h1>
+                    <h1>FIQUE POR DENTRO DAS NOVIDADES</h1>
                     <form>
                         <input type="text" name="email" id="email" placeholder='seu.email@gmail.com'/>
-                        <input type="button" value="submit" />
+                        <input type="button" value="submit" onClick={enviarEmail}/>
                     </form>
+                    {mensagem && <p className={style.msg}>{mensagem}</p>}
                 </div>
             </div>
 

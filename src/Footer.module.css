@@ -4,6 +4,7 @@
     display: grid;
     grid-template-columns: 350px auto;
     height: 370px;
+    width: 100%;
     padding:40px;
 }
 
@@ -18,10 +19,14 @@
     font-size: 16px;
     font-weight: bold;
     line-height: 2.5em;
-    list-style-position: inside;
+    list-style-type: none;
 }
 
-h1 {
+li:hover {
+    cursor: pointer;
+}
+
+.footer h1 {
     font-size: 24px;
     margin-bottom: 40px;
     
@@ -31,7 +36,10 @@ h1 {
     display: grid;
     grid-template-rows: 1fr 1fr;
     justify-items: center;
-    margin-right: 20px;
+}
+
+.update h1 {
+    text-align: center;
 }
 
 input[type="text"]{
@@ -41,6 +49,8 @@ input[type="text"]{
     height: 50px;
     background-color: #3A3A3A;
     border: 2px solid #FFF;
+    font-family: "IBM Plex Mono";
+    color: white;
     padding-left: 10px;
 }
 
@@ -57,9 +67,13 @@ input[type="button"]{
     width: 120px;
     border: 2px solid #FFF;
     font-family: "IBM Plex Mono";
-    font-weight: 600;
-    
+    font-weight: 600; 
 }
+
+input[type="button"]:hover{
+    cursor: pointer;
+}
+
 
 .icons{
     display: grid;
@@ -81,7 +95,73 @@ input[type="button"]{
     border-radius: 10px;
 }
 
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 767px) {
+    .footer{
+        height: auto;
+        grid-template-columns: 1fr;
+    }
+
+    .icons {
+        order: 3;
+        grid-template-columns: auto 0px;
+        margin-bottom: 20px;
+    }
+
+    .info{
+        order: 1;
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    .footer h1{
+        font-size: 16px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .update{
+        margin-top: 30px;
+        margin-bottom: 50px;
+    }
+
+    input[type="text"]{
+        width: 70%;
+        min-width: 100px;
+        max-width: 220px;
+        height: 40px;
+    }
+
+    ::placeholder{
+        opacity: 0;
+    }
+
+    input[type="button"]{
+        height: 40px;
+        width: 60px;
+        border: 2px solid #FFF;
+        font-family: "IBM Plex Mono";
+        font-weight: 600;
+        font-size: 12px;
+    }
+
+    .footer ul{
+        font-size: 12px;
+        line-height: 2.5em;
+    }
+
+    .logo{
+        height: 70px;
+    }
+
+    .line{
+        display: none;
+    }
+
+    .msg{
+        position: relative;
+        top: 20px;
+        font-size: 12px;
+    }
     
 }
 
@@ -94,12 +174,16 @@ input[type="button"]{
 
     .footer ul {
         font-size: 16px;
-        line-height: 2.5em;
     }
 
-    h1 {
+
+    .footer h1 {
         font-size: 20px;
         margin-bottom: 20px;
+    }
+
+    .update h1{
+        margin-top: 40px;
     }
 
     form {
@@ -137,6 +221,12 @@ input[type="button"]{
         width: 5px;
     }
 
+    .msg{
+        position: relative;
+        bottom: 20px;
+        font-size: 16px;
+    }
+
 }
 
 @media only screen and (min-width: 992px) {
@@ -151,7 +241,7 @@ input[type="button"]{
         line-height: 2.5em;
     }
 
-    h1 {
+    .footer h1 {
         font-size: 20px;
         margin-bottom: 40px;
     }
@@ -199,7 +289,7 @@ input[type="button"]{
         padding:40px;
     }
 
-    h1 {
+    .footer h1 {
         font-size: 24px;
         margin-bottom: 40px;
     }
@@ -216,4 +306,5 @@ input[type="button"]{
     .logo {
         height: 140px;
     }
+
 }
