@@ -1,20 +1,20 @@
 import './App.css'
+import Header from './Header'
 import Footer from './Footer'
 
 function App() {
 
   return (
     <>
-      
-      <header></header>
-      <div id='hero'>
-        <h1>Título</h1>
-        <p>parágrafo</p>
-      </div>
-      <div id='about'></div>
-      <div id='benefits'></div>
-      <div id='clients'></div>
-      <div id='finalCall'></div>
+      <Header/>
+      <main style={{backgroundColor:'white', height: '500px'}}>
+        <div id='hero'>
+        </div>
+        <div id='about'></div>
+        <div id='benefits'></div>
+        <div id='clients'></div>
+        <div id='finalCall'></div>
+      </main>
       <Footer/>
     </>
   )

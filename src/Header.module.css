@@ -1,0 +1,43 @@
+.header{
+    width: 100%;
+    background-color: #011F26;
+    font-family: 'IBM Plex Mono',serif, monospace;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.header svg{
+    fill: white;
+    height: 60px;
+    margin: 20px 0px 20px 30px;
+}
+
+.header svg:hover{
+    cursor: pointer;
+}
+
+
+.header ul{
+    list-style-type: none;
+    color: white;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.header li{
+    margin: 1em 1em;
+    font-size: 20px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    font-weight: 600;
+}
