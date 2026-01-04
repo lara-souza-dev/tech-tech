@@ -1,6 +1,7 @@
 import './App.css'
 import Header from './header/Header'
 import HeroSection from './hero/HeroSection'
+import AboutSection from './about/AboutSection'
 import Footer from './footer/Footer'
 
 function App() {
@@ -10,7 +11,8 @@ function App() {
       <Header/>
       <main>
         <HeroSection/>
-        <div id='about' style={{backgroundColor:'white' , height:'300px'}}></div>
+        <AboutSection/>
+        <div style={{backgroundColor:'white' , height:'300px'}}></div>
         <div id='benefits'></div>
         <div id='clients'></div>
         <div id='finalCall'></div>
