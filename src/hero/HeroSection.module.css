@@ -1,0 +1,99 @@
+.hero{
+    height: 720px;
+    position: relative;
+    overflow: hidden;
+}
+
+.side{
+    color: white;
+    background-color: #011f26ce;
+    height: 720px;
+    width: 650px;
+    padding: 30px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    text-align: center;
+}
+
+h1{
+    font-size: 64px;
+    margin-top: 10px;
+}
+
+h2{
+    color: #D5D5D5;
+    font-size: 40px;
+    margin-top: 30px;
+    margin-bottom: 45px;
+}
+
+p{
+    font-size: 20px;
+}
+
+.boxWrapper {
+    position: relative;
+    width: fit-content;
+    margin: auto;
+    margin-top: 60px;
+    margin-bottom: 100px;
+}
+
+.boxFront {
+    width: 310px;
+    height: 115px;
+    border-radius: 20px;
+    text-align: center;
+    background: white;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+}
+
+.boxBack {
+    border-radius: 15px;
+    text-align: center;
+    background: #eaeaea;
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    z-index: 1;
+    width: 310px;
+    height: 115px;
+}
+
+.boxFront p{
+    font-family: 'Silkscreen', sans-serif;
+    color: #011F26;
+    font-size: 28px;
+    position: absolute;
+    z-index: 3;
+}
+
+.hero svg{
+    fill: white;
+    height: 90px;
+}
+
+video{
+    display:block;
+}
+/*
+@media only screen and (max-width:460px){}
+
+@media only screen and (min-width: 461px){}
+*/
+@media only screen and (max-width: 1281px){
+    video{
+        height: 720px;
+        overflow: hidden;
+    }
+}
+@media only screen and (min-width: 1282px){
+    video{
+        width: 100vw;
+        min-height: 720px;
+    }
+}
