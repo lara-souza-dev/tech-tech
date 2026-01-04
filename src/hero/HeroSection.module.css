@@ -1,99 +1,220 @@
 .hero{
-    height: 720px;
     position: relative;
     overflow: hidden;
+    height: 280px;
 }
 
 .side{
     color: white;
     background-color: #011f26ce;
-    height: 720px;
-    width: 650px;
-    padding: 30px;
     position: absolute;
     top: 0;
     right: 0;
     text-align: center;
+    height: 280px;
+    width: 50vw;
+    padding: 10px;
 }
 
 h1{
-    font-size: 64px;
+    font-size: 16px;
     margin-top: 10px;
 }
 
 h2{
     color: #D5D5D5;
-    font-size: 40px;
-    margin-top: 30px;
-    margin-bottom: 45px;
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
 }
 
 p{
-    font-size: 20px;
+    font-size: 10px;
 }
 
 .boxWrapper {
     position: relative;
     width: fit-content;
     margin: auto;
-    margin-top: 60px;
-    margin-bottom: 100px;
+    margin-top: 8vw;
+    margin-bottom: 20px;
 }
 
 .boxFront {
-    width: 310px;
-    height: 115px;
-    border-radius: 20px;
     text-align: center;
     background: white;
     position: relative;
     z-index: 2;
     display: flex;
     align-items: center;
+    width: 100px;
+    height: 35px;
+    border-radius: 10px;
 }
 
 .boxBack {
-    border-radius: 15px;
     text-align: center;
     background: #eaeaea;
     position: absolute;
-    top: 20px;
-    left: 10px;
     z-index: 1;
-    width: 310px;
-    height: 115px;
+    top: 5px;
+    left: 3px;
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
 }
 
 .boxFront p{
     font-family: 'Silkscreen', sans-serif;
     color: #011F26;
-    font-size: 28px;
     position: absolute;
     z-index: 3;
 }
 
 .hero svg{
     fill: white;
-    height: 90px;
+    height: 30px
 }
 
 video{
     display:block;
+    height: 280px;
+    overflow: hidden;
 }
-/*
-@media only screen and (max-width:460px){}
 
-@media only screen and (min-width: 461px){}
-*/
-@media only screen and (max-width: 1281px){
+@media only screen and (min-width: 500px){
+    video{
+        width: 100vw;
+        max-width: 870px;
+        height: auto;
+        overflow: auto;
+    }
+}
+
+@media only screen and (min-width: 580px){
+    .hero{
+        height: 350px;
+    }
+
+    .side{
+        height: 350px;
+        padding: 20px;
+    }
+
+    h1{
+        font-size: 26px;
+    }
+
+    h2{
+        font-size: 18px;
+    }
+
+    p{
+        font-size: 14px;
+    }
+
+    .boxWrapper{
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+    .boxFront{
+        width: 150px;
+        height: 50px;
+        border-radius: 10px;
+    }
+
+    .boxBack{
+        width: 150px;
+        height: 50px;
+        top: 10px;
+        left: 5px;
+        border-radius: 5px;
+    }
+
+    .hero svg{
+        height: 50px;
+    }
+
+    video{
+        height: 350px;
+        width: auto;
+        overflow: hidden;
+    }
+}
+
+@media only screen and (min-width: 624px){
+    video{
+        width: 100vw;
+        height: auto;
+        overflow: auto;
+    }
+}
+
+@media only screen and (min-width: 844px){
+    .hero{
+        height: 720px;
+    }
+
+    .side{
+        height: 720px;
+        width: 650px;
+        padding: 30px;
+    }
+
+    h1{
+        font-size: 64px;
+        margin-top: 10px;
+    }
+
+    h2{
+        font-size: 40px;
+        margin-top: 30px;
+        margin-bottom: 45px;
+    }
+
+    p{
+        font-size: 20px;
+    }
+
+    .boxWrapper{
+        margin-top: 60px;
+        margin-bottom: 100px;
+    }
+
+    .boxFront{
+        width: 310px;
+        height: 115px;
+        border-radius: 20px;
+    }
+
+    .boxBack{
+        top: 20px;
+        left: 10px;
+        width: 310px;
+        height: 115px;
+        border-radius: 15px;
+    }
+
+    .boxFront p{
+        font-size: 28px;
+    }
+
+    .hero svg{
+        height: 90px;
+    }
+
     video{
         height: 720px;
         overflow: hidden;
+        width: auto;
+        max-width: none;
     }
 }
 @media only screen and (min-width: 1282px){
     video{
         width: 100vw;
-        min-height: 720px;
+        height: auto;
+        overflow: auto;
     }
 }
