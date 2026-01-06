@@ -4,6 +4,7 @@ import HeroSection from './hero/HeroSection'
 import AboutSection from './about/AboutSection'
 import BenefitsSection from './benefits/BenefitsSection'
 import ClientsSection from './clients/ClientsSection'
+import FinalCall from './final-call/FinalCall'
 import Footer from './footer/Footer'
 
 function App() {
@@ -16,8 +17,7 @@ function App() {
         <AboutSection/>
         <BenefitsSection/>
         <ClientsSection/>
-        <div style={{backgroundColor:'white' , height:'300px'}}></div>
-        <div id='finalCall'></div>
+        <FinalCall/>
       </main>
       <Footer/>
     </>
