@@ -1,0 +1,84 @@
+.titleWrapper{
+    background-color: #011F26;
+    width: 200px;
+    height: 40px;
+    border-radius: 0 7px 7px 0;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.yourModel h1{
+    color: white;
+    font-size: 16px;
+    margin-left: 20px;
+    margin-top: 0px;
+}
+
+.yourModel p{
+    font-size: 10px;
+    text-indent: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+@media only screen and (min-width: 580px){
+    .titleWrapper {
+        width: 300px;
+        height: 50px;
+        border-radius: 0 10px 10px 0;
+        margin-top: 50px;
+    }
+
+    .yourModel h1{
+        font-size: 18px;
+    }
+
+    .yourModel p{
+        font-size: 14px;
+    }
+
+}
+
+@media only screen and (min-width: 850px){
+    .titleWrapper {
+        width: 450px;
+        height: 70px;
+        border-radius: 0 15px 15px 0;
+        margin-top: 50px;
+    }
+
+    .yourModel h1{
+        font-size: 22px;
+        margin-left: 30px;
+    }
+
+    .yourModel p{
+        font-size: 16px;
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+}
+
+@media only screen and (min-width: 1222px){
+    .titleWrapper{
+        width: 600px;
+        height: 90px;
+        margin-top: 80px;
+        margin-bottom: 100px;
+    }
+
+    .yourModel h1{
+        font-size: 32px;
+        margin-left: 40px;
+    }
+
+    .yourModel p{
+        font-size: 18px;
+        text-indent: 30px;
+        margin-left: 90px;
+        margin-right: 90px;
+    }
+
+}

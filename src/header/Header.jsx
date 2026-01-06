@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import style from './Header.module.css'
+import { Link } from 'react-router-dom'
 
 function Header() {
     const [menuAberto, setMenuAberto] = useState(false)
@@ -22,8 +23,8 @@ function Header() {
             </div>
             <nav className={`${style.nav} ${menuAberto ? style.navOpen : ''}`}>
                 <ul className={`${style.menu} ${menuAberto ? style.menuOpen : ''}`}>
-                    <li><a href="#">início</a></li>
-                    <li><a href="#">produtos</a></li>
+                    <Link to={"/"}><li>início</li></Link>
+                    <Link to={"/productpage"}><li>produtos</li></Link>
                     <li><a href="#">sobre</a></li>
                     <li><a href="#">benefícios</a></li>
                     <li><a href="#">clientes</a></li>

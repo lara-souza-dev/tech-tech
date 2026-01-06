@@ -1,26 +1,18 @@
 import './App.css'
-import Header from './header/Header'
-import HeroSection from './hero/HeroSection'
-import AboutSection from './about/AboutSection'
-import BenefitsSection from './benefits/BenefitsSection'
-import ClientsSection from './clients/ClientsSection'
-import FinalCall from './final-call/FinalCall'
-import Footer from './footer/Footer'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import ProductPage from './product/ProductPage'
+import Home from './Home'
 
 function App() {
 
   return (
-    <>
-      <Header/>
-      <main>
-        <HeroSection/>
-        <AboutSection/>
-        <BenefitsSection/>
-        <ClientsSection/>
-        <FinalCall/>
-      </main>
-      <Footer/>
-    </>
+      <BrowserRouter>
+        <Routes>
+            <Route path='/' element={<Home/>}/>
+            <Route path='/productpage' element={<ProductPage/>}/>
+            <Route path='*' element={<h1>NOT FOUND</h1>}/>
+        </Routes>
+      </BrowserRouter>
   )
 }
 
