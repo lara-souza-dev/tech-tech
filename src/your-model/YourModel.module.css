@@ -1,3 +1,7 @@
+.image {
+    display: none;
+}
+
 .titleWrapper{
     background-color: #011F26;
     width: 200px;
@@ -23,6 +27,49 @@
     margin-right: 20px;
 }
 
+.boxWrapper {
+    position: relative;
+    width: fit-content;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+.boxFront {
+    background-color: #55AED1;
+    width: 140px;
+    height: 80px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 20px 0 rgba(0, 0, 0, 0.25);
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.boxBack{
+    border-radius: 5px;
+    box-shadow: 10px 10px 20px 0 rgba(0, 0, 0, 0.25);
+    background-color: #55AED1;
+    position: absolute;
+    z-index: 1;
+    top: 15px;
+    left: 6px;
+    width: 140px;
+    height: 80px;
+}
+
+.boxFront p{
+    font-family: 'Silkscreen', sans-serif;
+    color: white;
+    font-size: 16px;
+    text-indent: 0px;
+    width: 100%;
+    margin: 0;
+    text-align: center;
+}
+
 @media only screen and (min-width: 580px){
     .titleWrapper {
         width: 300px;
@@ -37,6 +84,10 @@
 
     .yourModel p{
         font-size: 14px;
+    }
+
+    .boxFront p{
+        font-size: 16px;
     }
 
 }
@@ -59,14 +110,59 @@
         margin-left: 40px;
         margin-right: 40px;
     }
+
+    .boxWrapper{
+        margin-top: 50px;
+        margin-bottom: 80px;
+    }
+
+    .boxFront{
+        width: 320px;
+        height: 100px;
+        border-radius: 15px;
+    }
+
+    .boxBack{
+        width: 320px;
+        height: 100px;
+        border-radius: 10px;
+        top: 17px;
+        left: 7px;
+    }
+
+    .boxFront p{
+        font-size: 20px;
+    }
 }
 
 @media only screen and (min-width: 1222px){
+    .yourModel{
+        display: flex;
+    }
+
+    .content{
+        width: 570px;
+    }
+
+    .image {
+        display: block;
+        overflow: hidden;
+        padding-left: 20px;
+    }
+
+    .image img {
+        width: 1854.71px;
+        height: 746.852px;
+        transform: rotate(-28.565deg);
+        aspect-ratio: 1854.71/746.85;
+        opacity: 40%;
+    }
+
     .titleWrapper{
         width: 600px;
         height: 90px;
         margin-top: 80px;
-        margin-bottom: 100px;
+        margin-bottom: 60px;
     }
 
     .yourModel h1{
@@ -77,8 +173,32 @@
     .yourModel p{
         font-size: 18px;
         text-indent: 30px;
-        margin-left: 90px;
-        margin-right: 90px;
+        margin-left: 50px;
+        margin-right: 0px;
     }
 
+    .boxFront p{
+        font-size: 26px;
+        margin: 0px;
+        text-indent: 0px;
+    }
+
+    .boxWrapper{
+        margin-top: 100px;
+    }
+
+}
+
+@media only screen and (min-width:1495px){
+    .yourModel{
+        justify-content: space-between;
+    }
+
+    .content{
+        width: 1000px;
+    }
+
+    .image{
+        width: 920px;
+    }
 }
