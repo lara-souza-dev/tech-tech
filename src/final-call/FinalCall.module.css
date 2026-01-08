@@ -25,6 +25,11 @@
     z-index: 2;
 }
 
+.boxFrontWant:hover{
+    background-color: #3ea1c8;
+    transform: translateY(8px);
+}
+
 .boxBackWant{
     border-radius: 5px;
     box-shadow: 10px 10px 20px 0 rgba(0, 0, 0, 0.25);

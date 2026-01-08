@@ -1,4 +1,5 @@
 import style from './AboutSection.module.css'
+import { Link } from 'react-router-dom';
 import { IoIosLink } from "react-icons/io";
 import { AiOutlinePercentage } from "react-icons/ai";
 import { TbCircuitSwitchOpen } from "react-icons/tb";
@@ -9,7 +10,7 @@ import { FaKeyboard } from "react-icons/fa";
 
 function AboutSection(){
     return(
-        <div className={style.about}>
+        <div className={style.about} id="about">
             <div className={style.text}>
                 <div className={style.titleWrapper}>
                     <h1>SOBRE O PRODUTO</h1>
@@ -21,12 +22,14 @@ function AboutSection(){
                 <p>Ah, e não precisa ser um expert em teclados para montar o seu não. Aqui na Tech Tech, prezamos pela acessibilidade do nosso produto. Não se preocupe, cada passo ficará bem explicadinho ;).</p>
                 <br/>
                 <p>Vamos fazer tech tech do seu jeito?</p>
-                <div className={style.boxWrapper}>
-                    <div className={style.boxBack}></div>
-                    <div className={style.boxFront}>
-                        <p>QUERO AGORA!</p>
+                <Link to={"/productpage"}>
+                    <div className={style.boxWrapper}>
+                        <div className={style.boxBack}></div>
+                        <div className={style.boxFront}>
+                            <p>QUERO AGORA!</p>
+                        </div>
                     </div>
-                </div>
+                </Link>
             </div>              
             <div className={style.infographic}>
                 <ul className={style.steps}>

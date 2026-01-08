@@ -8,7 +8,7 @@ import dora from '../img/dora.png'
 
 function ClientsSection (){
     return(
-        <div className={style.clients}>
+        <div className={style.clients} id="clients">
             <div className={style.titleWrapper}>
                 <h1>CLIENTES</h1>
             </div>

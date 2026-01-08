@@ -45,6 +45,14 @@
     padding: 30px;
 }
 
+.card:hover{
+    background-color: #4282d0;
+    transform: scale(1.03);
+    transition-property: all;
+    transition-duration: 80ms;
+    transition-timing-function: ease-in;
+}
+
 @media only screen and (min-width:580px){
     .titleWrapper{
         width: 300px;

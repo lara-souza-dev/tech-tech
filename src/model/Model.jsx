@@ -7,7 +7,7 @@ import red from '../img/red.png'
 
 function Model(){
     return(
-        <div className={style.model}>
+        <div className={style.model} id="product">
             <div className={style.titleWrapper}>
                 <h1>MODELOS PRONTOS</h1>
             </div>

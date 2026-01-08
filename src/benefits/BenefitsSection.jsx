@@ -2,7 +2,7 @@ import style from './BenefitsSection.module.css';
 
 function BenefitsSection(){
     return(
-        <div className={style.benefits}>
+        <div className={style.benefits} id="benefits">
             <div className={style.titleWrapper}>
                 <h1>BENEFÍCIOS</h1>
             </div>

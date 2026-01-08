@@ -52,6 +52,11 @@ p{
     border-radius: 10px;
 }
 
+.boxFront:hover{
+    background-color: #fbf9f9;
+    transform: translateY(5px);
+}
+
 .boxBack {
     text-align: center;
     background: #eaeaea;

@@ -1,4 +1,5 @@
 import style from './FinalCall.module.css'
+import { Link } from 'react-router-dom'
 
 function FinalCall (){
     return(
@@ -11,12 +12,14 @@ function FinalCall (){
                     <p>Continue fazendo “tec tec” com a Tech Tech.</p>
                 </div>
             </div>
-            <div className={style.boxWrapperWant}>
-                <div className={style.boxBackWant}></div>
-                <div className={style.boxFrontWant}>
-                    <p>QUERO ADQUIRIR O MEU!</p>
+            <Link to={"/productpage"}>
+                <div className={style.boxWrapperWant}>
+                    <div className={style.boxBackWant}></div>
+                    <div className={style.boxFrontWant}>
+                        <p>QUERO ADQUIRIR O MEU!</p>
+                    </div>
                 </div>
-            </div>
+            </Link>
         </div>
     )
 }
