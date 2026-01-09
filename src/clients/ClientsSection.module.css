@@ -32,12 +32,38 @@
     color: white;
 }
 
+.carousel {
+        width: 100%;
+        margin: 0 auto;    
+        padding: 0 20px;   
+}
+
+.mySwiper {
+    width: 100%;
+    margin: 0 auto;
+}
+
+:global(.swiper-button-next),
+:global(.swiper-button-prev) {
+  color: #55AED1;
+}
+
+:global(.swiper-wrapper){
+    margin: auto;
+}
+
+.swiperSlide{
+    display: flex;
+    justify-content: center;
+}
+
 .clients img {
     width: 95px;
     height: 95px;
     border-radius: 50%;
     position: absolute;
-    left: 55px;
+    left: 50%;
+    transform: translateX(-50%);
     top: 0px;
 }
 
@@ -48,7 +74,8 @@
     width: 110px;
     position: absolute;
     bottom: 25px;
-    right: 45px;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .starFilled {
@@ -59,30 +86,10 @@
     color: #A09F9F;
 }
 
-.carousel{
-    display: flex;
-    overflow: hidden;
-}
-
-.carousel::-webkit-scrollbar {
-    display: none;
-}
-
-.group {
-    display: flex;
-    align-content: center;
-    justify-content: center;
-    animation: spin 40s linear infinite; 
-
-    will-change: transform;
-    transform: translate3d(0,0,0);
-}
-
 .cardImage {
     flex: 0 0 200px;
     position: relative;
     height: 320px;
-    margin-right: 30px;
 }
 
 .cardInfo {
@@ -90,19 +97,10 @@
     background-color: #011F26;
     border-radius: 10px;
     box-shadow: 5px 5px 10px 0 rgba(0, 0, 0, 0.25);
-    padding: 25px;
+    padding: 25px 50px;
     position: absolute;
     top: 50px;
     z-index: -1;
-}
-
-@keyframes spin {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-100%);
-    }
 }
 
 @media only screen and (min-width:580px){
@@ -128,14 +126,12 @@
     .clients img {
         width: 115px;
         height: 115px;
-        left: 70px;
     }
 
     .rating {
         font-size: 1.5em;
         width: 150px;
         bottom: 25px;
-        right: 50px;
     }
 
     .cardImage {
@@ -147,6 +143,10 @@
     .cardInfo {
         height: 340px;
         padding: 40px;
+    }
+
+    .carousel {
+        max-width: 580px; 
     }
 
 }
@@ -176,14 +176,17 @@
     .clients img {
         width: 155px;
         height: 155px;
-        left: 100px;
+    }
+
+    .carousel {
+        max-width: 850px; 
+        padding: 0 50px;
     }
 
     .rating {
         font-size: 2em;
         width: 200px;
         bottom: 40px;
-        right: 75px;
     }
 
     .cardImage {
@@ -196,6 +199,8 @@
         height: 400px;
         border-radius: 20px;
         margin-top: 25px;
+        padding-left: 60px;
+        padding-right: 60px;
     }
 }
 
@@ -219,8 +224,10 @@
     .clients p{
         font-size: 18px;
     }
-    .cardImage {
-        margin-right: 60px;
+
+    .carousel {
+        max-width: 1430px; 
+        padding: 0 40px;
     }
 
     .rating {
@@ -231,5 +238,11 @@
 
     .cardInfo{
         height: 420px;
+    }
+}
+
+@media only screen and (min-width: 1450px){
+    .carousel{
+        padding: 0;
     }
 }
